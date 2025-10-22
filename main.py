@@ -2,12 +2,12 @@
 # You must:
 
 
-# def new_sentence(a):
-#     sentence = a.split('-')
-#     for i in sentence:
-#         print(i)
+def new_sentence(a):
+    sentence = a.split('-')
+    for i in sentence:
+        print(i)
     
-# new_sentence("Emma-is-a-data-scientist")
+new_sentence("Emma-is-a-data-scientist")
 
 
 
@@ -15,33 +15,33 @@
  
 #without slicing
 
-# def reverse (a):
-#     new = ""
-#     for i in a:
-#         new = i+new
-#     print(new)
-# reverse("python")
+def reverse (a):
+    new = ""
+    for i in a:
+        new = i+new
+    print(new)
+reverse("python")
 
 # with slicing
 
-# def reverse(a):
-#     new = a[::-1]
-#     print(new)
+def reverse(a):
+    new = a[::-1]
+    print(new)
 
-# reverse("Python")
+reverse("Python")
 
 
 # 3. Write a Python program to count the number of consonants in a given string.
  
 
-# def find_consonants(c):
-#     count = 0
-#     for j in c:
-#         if j != "e" and j != "a" and j != "i" and j != "o" and j != "u" and j != " " :
-#             count = count+1
-#     print("the total number of consonants is :",count)
+def find_consonants(c):
+    count = 0
+    for j in c:
+        if j != "e" and j != "a" and j != "i" and j != "o" and j != "u" and j != " " :
+            count = count+1
+    print("the total number of consonants is :",count)
             
-# find_consonants("Hello World")
+find_consonants("Hello World")
 
 
 
@@ -49,30 +49,17 @@
  
 
 
-# def remove_space(a):
-#     new = ""
-#     for i in a:
-#         if i != " ":
-#             new = new+i
-#     print(new)
+def remove_space(a):
+    new = ""
+    for i in a:
+        if i != " ":
+            new = new+i
+    print(new)
         
-# remove_space(" Python is awesome")
+remove_space(" Python is awesome")
 
 
 # 5. Write a Python program that asks the user to enter a password and checks if it is strong. A password is considered strong if:
-# It has at least 8 characters and  atleast one special character (!@#$%^&*).
-# Print whether the password is strong or not.
-# Input:
-# Password: my@password
-# Output:
-# Password is strong
-# Input:
-# Password: python123
-# Output:
-# Password is not strong
-
-
-
 
 
 def password_check():
