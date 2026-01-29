@@ -2,12 +2,16 @@
 # You must:
 
 
+
 def new_sentence(a):
     sentence = a.split('-')
     for i in sentence:
         print(i)
     
 new_sentence("Emma-is-a-data-scientist")
+
+
+
 
 
 
